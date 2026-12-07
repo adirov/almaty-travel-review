@@ -246,6 +246,9 @@ def main():
     # Second SEO pass (17.11.2026): x-default, related tours, EN wording, keywords, gallery pagination noindex.
     import seo_round2
     page_map = seo_round2.apply(page_map)
+    # Indexing fixes (07.12.2026): school pages canonical to snow-school.kz, private tours hub on /tours/.
+    import index_fixes
+    page_map = index_fixes.apply(page_map)
     for rel in seo_patches.DROP:
         for r in (rel, 'summer/' + rel):
             p = os.path.join(OUT, r)
@@ -285,7 +288,8 @@ def write_extras(pages):
     today = date.today().isoformat()
     urls = []
     for rel, s in pages:
-        if rel.startswith('summer/') or re.search(r'/photo/(?:\d+/)?p/\d+/', rel):
+        # photo albums stay open but out of the sitemap: crawl budget goes to tours (07.12.2026)
+        if rel.startswith('summer/') or re.search(r'(?:^|/)photo/', rel):
             continue
         url = '/' + rel[:-len('index.html')] if rel.endswith('index.html') else '/' + rel
         m = re.search(r'<link rel="canonical" href="([^"]+)"', s)
