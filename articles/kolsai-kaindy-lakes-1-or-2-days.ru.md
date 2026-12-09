@@ -1,7 +1,7 @@
 ---
 title: "Озёра Кольсай и Каинды из Алматы: 1 день или 2?"
 description: "Кольсай и Каинды за один длинный день или за два спокойных: дорога на Каинды, маршрут на 2 дня и как выбрать."
-status: published
+status: draft
 date: 2026-12-09
 image: /assets/images/tours/kaindy-lake-sunken-forest.webp
 image_alt: Затопленный еловый лес в озере Каинды
