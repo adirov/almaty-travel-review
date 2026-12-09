@@ -16,6 +16,7 @@ Two modes:
   build_live.py calls apply(page_map, ...)   public site: only status=published. Draft pages are removed,
                                              so they never reach almaty-travel.kz or its sitemap.
 To publish: change "status: draft" to "status: published", run preview, commit, rebuild live.
+Scheduling: status "published" with a future date = hidden on the public site until that date (Almaty time).
 """
 import html
 import yaml
@@ -120,8 +121,16 @@ def nice_date(d, lang):
     return '%d %s %s' % (int(day), months[int(m) - 1], y)
 
 
+def today_almaty():
+    """YYYY-MM-DD in Almaty (UTC+5). A published article with a future date stays off the public site until that day;"""
+    import datetime
+    return (datetime.datetime.utcnow() + datetime.timedelta(hours=5)).strftime('%Y-%m-%d')
+
+
 def visible(articles, include_drafts):
-    return [a for a in articles if include_drafts or a['status'] == 'published']
+    # the CMS workflow rebuilds live-site every night, so a scheduled article appears on its date by itself.
+    today = today_almaty()
+    return [a for a in articles if include_drafts or (a['status'] == 'published' and str(a['date']) <= today)]
 
 
 def render(a, tpl, host, base, langs_available):
