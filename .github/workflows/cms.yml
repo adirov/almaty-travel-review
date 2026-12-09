@@ -9,6 +9,9 @@ on:
   push:
     branches: [codex/demo]
   workflow_dispatch:
+  # Every night at 00:07 Almaty: if an article is dated today, rebuild live-site so it goes public (tools/articles.py).
+  schedule:
+    - cron: "7 19 * * *"
 permissions:
   contents: write
   pages: write
@@ -16,8 +19,24 @@ concurrency:
   group: cms-codex-demo
   cancel-in-progress: false
 jobs:
+  # On the nightly run, go on only when some article has today's date (Almaty) in `date:`.
+  due:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: codex/demo
+      - id: check
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          TODAY=$(TZ=Asia/Almaty date +%F)
+          if grep -lE "^date: \"?$TODAY\"?\s*$" articles/*.md; then echo "run=true" >> "$GITHUB_OUTPUT"; else echo "run=false" >> "$GITHUB_OUTPUT"; fi
+
   apply:
-    if: github.actor != 'github-actions[bot]'
+    needs: due
+    if: github.actor != 'github-actions[bot]' && needs.due.outputs.run == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -59,7 +78,7 @@ jobs:
           gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null || true
 
   live:
-    needs: apply
+    needs: [due, apply]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
