@@ -3,7 +3,7 @@
 #    articles are re-rendered, the SEO pass runs, and the content files are re-synced from the HTML
 #    (so changes made in code are never reverted). Result is committed back to codex/demo.
 # 2) live: the public build (tools/build_live.py) is committed to the live-site branch.
-# Nothing here touches the hosting: almaty-travel.kz changes only after a deploy (tools/deploy.php).
+# 3) deploy: almaty-travel.kz pulls the new live-site build itself (tools/sync-live.php on the server).
 name: CMS
 on:
   push:
@@ -104,3 +104,15 @@ jobs:
           if git diff --cached --quiet; then echo "live-site is up to date"; exit 0; fi
           git commit -q -m "Build $(date +%Y%m%d) from codex/demo $SRC_SHA (auto)"
           git push --quiet origin HEAD:live-site
+      # almaty-travel.kz pulls live-site from GitHub itself (tools/sync-live.php, installed on the server by hand).
+      # Each call copies files for ~20 s; repeat until it answers "done".
+      - name: Deploy to almaty-travel.kz
+        run: |
+          WANT=$(git ls-remote origin refs/heads/live-site | cut -f1)
+          for i in $(seq 1 60); do
+            R=$(curl -sS -m 70 "https://www.almaty-travel.kz/_sync-live-4b7e.php?want=$WANT" || true)
+            echo "$R"
+            case "$R" in *'"status":"done"'*) exit 0;; esac
+            sleep 5
+          done
+          echo "::warning::almaty-travel.kz sync did not finish; open the URL above to resume"
