@@ -1,7 +1,7 @@
 ---
 title: "Kolsai and Kaindy lakes from Almaty: 1-day or 2-day private tour?"
 description: "Should you see Kolsai and Kaindy lakes in one long day or two relaxed days? The 4x4 road to Kaindy, the 2-day route and how to choose."
-status: published
+status: draft
 date: 2026-12-09
 image: /assets/images/tours/kaindy-lake-sunken-forest.webp
 image_alt: Sunken spruce forest in Kaindy Lake
