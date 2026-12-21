@@ -3,7 +3,7 @@ page: en/winter/almaty-snow-school/index.html
 url: /en/winter/almaty-snow-school/
 section: Зима
 title: 'Almaty Snowboard School: snowboard lessons | Kazakhstan Travel'
-description: 'Our partner snowboard school in Almaty: private lessons from 50,000 KZT, group lessons 25,000 KZT per person, kids training from age 5 and off-piste guiding. Book…'
+description: 'Our partner snowboard school in Almaty: private lessons from 45,000 KZT, group lessons 40,000 KZT per person, kids training from age 5 and off-piste guiding. Book…'
 h1: Almaty Snowboard School
 text_locked: false
 photos: []
