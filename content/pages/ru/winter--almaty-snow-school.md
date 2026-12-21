@@ -3,7 +3,7 @@ page: ru/winter/almaty-snow-school/index.html
 url: /ru/winter/almaty-snow-school/
 section: Зима
 title: 'Almaty Snowboard School: уроки сноуборда | Kazakhstan Travel'
-description: 'Партнёрская школа сноуборда в Алматы: индивидуальные уроки от 50 000 ₸, групповые — 25 000 ₸ с человека, детские тренировки от 5 лет и катание вне трасс с гидом…'
+description: 'Партнёрская школа сноуборда в Алматы: индивидуальные уроки от 45 000 ₸, групповые — 40 000 ₸ с человека, детские тренировки от 5 лет и катание вне трасс с гидом…'
 h1: Almaty Snowboard School
 text_locked: false
 photos: []
