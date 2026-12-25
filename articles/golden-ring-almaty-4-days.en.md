@@ -1,5 +1,6 @@
 ---
 title: "Golden Ring of Almaty region: Altyn-Emel, Charyn, Kolsai and Kaindy in 4 days"
+seo_title: "Golden Ring of Almaty in 4 Days: Private Tour Plan"
 description: "A day-by-day plan of the 4-day private Golden Ring tour from Almaty: the Singing Dune, Aktau Mountains, Charyn Canyon, Kolsai and Kaindy lakes."
 status: published
 date: 2026-12-19

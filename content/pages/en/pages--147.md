@@ -2,8 +2,8 @@
 page: en/pages/147.html
 url: /en/pages/147.html
 section: Информационные страницы
-title: Airplane and helicopter flights | Kazakhstan Travel
-description: Airplane and helicopter flights. Contact Kazakhstan Travel on WhatsApp to discuss your dates and tour.
+title: "Helicopter and Airplane Flights in Almaty"
+description: "Scenic flights from Almaty: helicopter tours to Big Almaty Lake, Charyn and Kolsai, and light aircraft routes over the mountains."
 h1: Airplane and helicopter flights
 text_locked: false
 photos:

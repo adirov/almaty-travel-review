@@ -1,5 +1,6 @@
 ---
 title: "Charyn Canyon private day trip from Almaty: what to expect"
+seo_title: "Charyn Canyon Private Day Trip: What to Expect"
 description: "How a private day trip to Charyn Canyon from Almaty works: the drive, the Valley of Castles, the best season and what is included."
 status: published
 date: 2026-12-09

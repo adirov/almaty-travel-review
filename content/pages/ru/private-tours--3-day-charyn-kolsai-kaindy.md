@@ -2,8 +2,8 @@
 page: ru/private-tours/3-day-charyn-kolsai-kaindy/index.html
 url: /ru/private-tours/3-day-charyn-kolsai-kaindy/
 section: Частные туры
-title: Чарын, Кольсай и Каинды — тур на 3 дня | Kazakhstan Travel
-description: Чарын, Кольсай и Каинды — тур на 3 дня. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Чарын, Кольсай и Каинды: частный тур на 3 дня"
+description: "Три дня без спешки: Каинды, Кольсай, Чёрный и Лунный каньоны, Темирлик и Чарын. Частный тур из Алматы на внедорожнике с гидом-водителем."
 h1: Чарын, Кольсай и Каинды — тур на 3 дня
 text_locked: false
 photos:

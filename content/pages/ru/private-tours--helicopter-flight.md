@@ -2,8 +2,8 @@
 page: ru/private-tours/helicopter-flight/index.html
 url: /ru/private-tours/helicopter-flight/
 section: Частные туры
-title: Вертолётные прогулки | Kazakhstan Travel
-description: Вертолётные прогулки. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Полёт на вертолёте в Алматы: БАО, Чарын, Кольсай"
+description: "Частные вертолётные экскурсии из Боралдая: БАО около 3 часов, Чарын около 5 часов, Кольсай и Чарын около 7 часов, с остановками на маршруте."
 h1: Вертолётные прогулки
 text_locked: false
 photos: []

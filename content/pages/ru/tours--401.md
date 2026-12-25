@@ -2,8 +2,8 @@
 page: ru/tours/401/index.html
 url: /ru/tours/401/
 section: Туры (старые адреса)
-title: Фрирайд | Kazakhstan Travel
-description: Фрирайд. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Фрирайд в Алматы: внетрассовое катание"
+description: "Фрирайд в горах Алматы для опытных лыжников и сноубордистов. Маршрут подбираем по снегу, погоде и подготовке группы, снаряжение и транспорт согласуем."
 h1: Фрирайд
 text_locked: false
 photos: []

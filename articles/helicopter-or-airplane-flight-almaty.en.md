@@ -1,5 +1,6 @@
 ---
 title: "Helicopter or light aircraft: scenic flights near Almaty compared"
+seo_title: "Helicopter or Airplane Flight in Almaty: Which to Pick"
 description: "How the helicopter excursions from Boraldai and the light aircraft flights from Shalkar differ: routes, durations, group size and who each one suits."
 status: published
 date: 2026-12-23

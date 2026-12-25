@@ -1,5 +1,6 @@
 ---
 title: "Almaty in winter: what to do with a private guide"
+seo_title: "Almaty in Winter: What to See and Do"
 description: "Visiting Almaty in winter? Mountain resorts, ski and snowboard lessons, winter day trips to Charyn and the lakes, and how a private tour works in winter."
 status: published
 date: 2026-12-09

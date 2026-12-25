@@ -2,8 +2,8 @@
 page: en/private-tours/winter-kolsai-charyn/index.html
 url: /en/private-tours/winter-kolsai-charyn/
 section: Частные туры
-title: Winter tour to Kolsai Lake and Charyn Canyon | Kazakhstan Travel
-description: Express tour to Kolsai Lake & Charyn Canyon National park. Contact Kazakhstan Travel on WhatsApp to discuss your dates and tour.
+title: "Winter Day Tour to Kolsai Lake and Charyn Canyon"
+description: "Private winter day trip from Almaty: Charyn Canyon and Kolsai Lake by 4x4. Leave at 7:00, back by 23:00. Driver-guide and park tickets included."
 h1: Express tour to Kolsai Lake & Charyn Canyon National park
 text_locked: false
 photos: []

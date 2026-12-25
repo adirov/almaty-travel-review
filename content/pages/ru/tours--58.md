@@ -2,8 +2,8 @@
 page: ru/tours/58/index.html
 url: /ru/tours/58/
 section: Туры (старые адреса)
-title: Озеро Каинды | Kazakhstan Travel
-description: Озеро Каинды. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Озеро Каинды: частные туры из Алматы"
+description: "Озеро Каинды с затопленным лесом: экспресс из Алматы за 1 день или 2 дня вместе с Кольсаем и Чарыном. Внедорожник 4x4 и гид-водитель."
 h1: Озеро Каинды
 text_locked: false
 photos:

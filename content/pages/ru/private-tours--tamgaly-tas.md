@@ -2,8 +2,8 @@
 page: ru/private-tours/tamgaly-tas/index.html
 url: /ru/private-tours/tamgaly-tas/
 section: Частные туры
-title: Тамгалы-Тас — петроглифы на реке Или | Kazakhstan Travel
-description: Тамгалы-Тас — петроглифы на реке Или. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Тамгалы-Тас из Алматы: петроглифы на реке Или"
+description: "Частная поездка на 1 день к петроглифам Тамгалы-Тас на реке Или: выезд в 9:00, возвращение в 17:00. По желанию подъём на смотровую площадку."
 h1: Тамгалы-Тас — петроглифы на реке Или
 text_locked: false
 photos: []

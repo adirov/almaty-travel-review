@@ -2,8 +2,8 @@
 page: ru/pages/13.html
 url: /ru/pages/13.html
 section: Информационные страницы
-title: О компании Kazakhstan Travel | Kazakhstan Travel
-description: Kazakhstan Travel. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Kazakhstan Travel: туроператор из Алматы с 2011 года"
+description: "Лицензированный туроператор из Алматы, работаем с 2011 года. Частные джип-туры по Казахстану с гидом-водителем, 700–1000 гостей в год."
 h1: О компании Kazakhstan Travel
 text_locked: false
 photos:

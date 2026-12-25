@@ -2,8 +2,8 @@
 page: en/tours/810/index.html
 url: /en/tours/810/
 section: Туры (старые адреса)
-title: Tour programs from Almaty | Kazakhstan Travel
-description: Tour programs from Almaty. Contact Kazakhstan Travel on WhatsApp to discuss your dates and tour.
+title: "Private Tour Programs from Almaty, 1 to 6 Days"
+description: "All our private tours from Almaty in one list: Charyn, Kolsai, Kaindy, Altyn-Emel, Big Almaty Lake, Turgen and the Golden Ring. 1 to 6 days."
 h1: Tour programs from Almaty
 text_locked: true
 photos: []

@@ -2,8 +2,8 @@
 page: ru/private-tours/1-day-altyn-emel-singing-dune/index.html
 url: /ru/private-tours/1-day-altyn-emel-singing-dune/
 section: Частные туры
-title: 'Алтын-Эмель за один день: Поющий бархан | Kazakhstan Travel'
-description: 'Алтын-Эмель за один день: Поющий бархан. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.'
+title: "Поющий бархан из Алматы: частный тур на 1 день"
+description: "Поездка в Алтын-Эмель на 1 день: дорога по нацпарку, подъём на Поющий бархан, пикник. Выезд в 7:00, возвращение в 20:30. Только ваша группа."
 h1: 'Алтын-Эмель за один день: Поющий бархан'
 text_locked: false
 photos: []

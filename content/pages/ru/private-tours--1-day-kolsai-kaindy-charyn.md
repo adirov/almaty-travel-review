@@ -2,8 +2,8 @@
 page: ru/private-tours/1-day-kolsai-kaindy-charyn/index.html
 url: /ru/private-tours/1-day-kolsai-kaindy-charyn/
 section: Частные туры
-title: Каинды, Кольсай и Чарын — экспресс на один день | Kazakhstan Travel
-description: Экспресс-тур на озеро Кольсай и в Чарынский каньон. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Кольсай, Каинды и Чарын за 1 день из Алматы"
+description: "Частный экспресс-тур: озёра Каинды и Кольсай и Чарынский каньон за один день. Выезд в 6:00, возвращение в 23:00. Внедорожник 4x4 и гид-водитель."
 h1: Каинды, Кольсай и Чарын — экспресс на один день
 text_locked: false
 photos:
