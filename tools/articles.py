@@ -145,7 +145,8 @@ def render(a, tpl, host, base, langs_available):
         s = s.replace('%s/%s/guide/%s/' % (base, other, slug), '%s/%s/guide/' % (base, other))
         s = re.sub(r'<link rel="alternate" hreflang="%s"[^>]*>' % lang, '', s)
     s = s.replace('%s/summer/%s/guide/%s/' % (base, lang, slug), '%s/summer/%s/guide/' % (base, lang))
-    title = '%s | Kazakhstan Travel' % a['title']
+    # seo_title: optional short title for Google only; the H1 and link lists keep `title`
+    title = a.get('seo_title') or '%s | Kazakhstan Travel' % a['title']
     desc = a['description']
     s = re.sub(r'<title>[^<]*</title>', lambda m: '<title>%s</title>' % html.escape(title, quote=False), s, count=1)
     for attr, val in (('name="description"', desc), ('property="og:title"', title), ('property="og:description"', desc),

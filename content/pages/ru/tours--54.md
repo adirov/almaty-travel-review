@@ -2,8 +2,8 @@
 page: ru/tours/54/index.html
 url: /ru/tours/54/
 section: Туры (старые адреса)
-title: Озеро Кольсай | Kazakhstan Travel
-description: Озеро Кольсай. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Озёра Кольсай: частные туры из Алматы"
+description: "Поездка на озёра Кольсай из Алматы: экспресс за 1 день или 2 дня с Чарыном и Каинды. Внедорожник 4x4, гид-водитель и билеты в парки включены."
 h1: Озеро Кольсай
 text_locked: false
 photos:

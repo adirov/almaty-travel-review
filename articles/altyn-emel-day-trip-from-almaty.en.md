@@ -1,5 +1,6 @@
 ---
 title: "Altyn-Emel day trip from Almaty: Singing Dune or the full park?"
+seo_title: "Altyn-Emel Day Trip: Singing Dune or the Full Park"
 description: "Two ways to see Altyn-Emel National Park in one private day from Almaty: the Singing Dune only, or the dune plus the Aktau Mountains."
 status: published
 date: 2026-12-11

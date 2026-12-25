@@ -2,8 +2,8 @@
 page: ru/private-tours/airplane-flight/index.html
 url: /ru/private-tours/airplane-flight/
 section: Частные туры
-title: Полёт на самолёте | Kazakhstan Travel
-description: Полёт на самолёте. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Полёт на самолёте в Алматы: маршруты над горами"
+description: "Полёты с аэродрома Шалкар: над Алматы 45 минут, «8 озёр» 55 минут, Тургень 90 минут, Чарын и Поющий бархан около 2 часов. До 3 пассажиров."
 h1: Полёт на самолёте
 text_locked: false
 photos:

@@ -2,8 +2,8 @@
 page: ru/private-tours/4-day-golden-ring-almaty/index.html
 url: /ru/private-tours/4-day-golden-ring-almaty/
 section: Частные туры
-title: Золотое кольцо — тур на 4 дня | Kazakhstan Travel
-description: Золотое кольцо — круговой тур по национальным паркам Алматинской области, 4 дня. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Золотое кольцо Алматы за 4 дня: частный тур"
+description: "Алтын-Эмель, Поющий бархан, горы Актау, Чарын, Кольсай и Каинды за 4 дня. Частный тур из Алматы на внедорожнике 4x4 с гидом-водителем."
 h1: Золотое кольцо — круговой тур по национальным паркам Алматинской области, 4 дня
 text_locked: false
 photos:

@@ -2,8 +2,8 @@
 page: ru/private-tours/1-day-altyn-emel-full-park/index.html
 url: /ru/private-tours/1-day-altyn-emel-full-park/
 section: Частные туры
-title: 'Алтын-Эмель за один день: Актау и Поющий бархан | Kazakhstan Travel'
-description: 'Алтын-Эмель за 1 день: Актау и Поющий бархан. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.'
+title: "Алтын-Эмель за 1 день: горы Актау и Поющий бархан"
+description: "Частный тур из Алматы на 1 день: горы Актау, старая ива и подъём на Поющий бархан. Выезд в 7:00, возвращение в 22:30. Внедорожник 4x4 и гид-водитель."
 h1: 'Алтын-Эмель за один день: Актау и Поющий бархан'
 text_locked: false
 photos: []

@@ -2,8 +2,8 @@
 page: ru/private-tours/4-day-kegen-golden-ring/index.html
 url: /ru/private-tours/4-day-kegen-golden-ring/
 section: Частные туры
-title: Золотое кольцо от пограничного пункта Кеген | Kazakhstan Travel
-description: Золотое кольцо от пограничного пункта Кеген. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Тур от границы Кеген: Кольсай, Каинды, Чарын, 4 дня"
+description: "Частный тур на 4 дня со встречей на границе в Кегене: Кольсай, Каинды, Чарынский каньон и горячие источники Чунджи. Внедорожник и гид-водитель."
 h1: Золотое кольцо от пограничного пункта Кеген
 text_locked: false
 photos:

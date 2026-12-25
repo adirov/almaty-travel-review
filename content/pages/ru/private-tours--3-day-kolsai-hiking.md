@@ -2,8 +2,8 @@
 page: ru/private-tours/3-day-kolsai-hiking/index.html
 url: /ru/private-tours/3-day-kolsai-hiking/
 section: Частные туры
-title: Национальные парки Чарын, Кольсай и Каинды | Kazakhstan Travel
-description: Национальные парки Чарын, Кольсай и Каинды. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Хайкинг на Кольсай, Каинды и в Чарын, 3 дня"
+description: "Хайкинг-тур на 3 дня из Алматы: Чарынский каньон, Каинды и Кольсайские озёра. В первый день около 10 км пешком, ночь в юртах в селе Саты."
 h1: Национальные парки Чарын, Кольсай и Каинды
 text_locked: false
 photos:

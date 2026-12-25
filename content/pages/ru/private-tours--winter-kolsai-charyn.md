@@ -2,8 +2,8 @@
 page: ru/private-tours/winter-kolsai-charyn/index.html
 url: /ru/private-tours/winter-kolsai-charyn/
 section: Частные туры
-title: Зимний тур на Кольсай и в Чарын | Kazakhstan Travel
-description: Зимний экспресс-тур на озеро Кольсай и в Чарынский каньон. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Зимний тур на Кольсай и Чарын из Алматы за 1 день"
+description: "Зимний частный тур на 1 день: Чарынский каньон и озеро Кольсай. Выезд в 7:00, возвращение в 23:00. Внедорожник 4x4, гид-водитель, билеты в парки."
 h1: Зимний экспресс-тур на озеро Кольсай и в Чарынский каньон
 text_locked: false
 photos: []

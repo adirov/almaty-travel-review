@@ -2,8 +2,8 @@
 page: ru/pages/19.html
 url: /ru/pages/19.html
 section: Информационные страницы
-title: Парапланеризм | Kazakhstan Travel
-description: Парапланеризм. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Полёт на параплане в Алматы с инструктором"
+description: "Полёт на параплане в тандеме с инструктором: Шымбулак, Ушконыр и маршрут Шымбулак — Медеу. Время вылета зависит от погоды."
 h1: Парапланеризм
 text_locked: false
 photos: []

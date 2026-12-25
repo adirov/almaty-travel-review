@@ -2,8 +2,8 @@
 page: ru/private-tours/3-day-altyn-emel-charyn-kolsai-kaindy/index.html
 url: /ru/private-tours/3-day-altyn-emel-charyn-kolsai-kaindy/
 section: Частные туры
-title: Экспресс «Золотое кольцо» — тур на 3 дня | Kazakhstan Travel
-description: Экспресс «Золотое кольцо» — круговой тур по национальным паркам Алматинской области. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Золотое кольцо Алматы: частный тур на 3 дня"
+description: "Озёра Кольсай и Каинды, Чарынский каньон и Поющий бархан за 3 дня. Частный джип-тур из Алматы с гидом-водителем, ночь в юртах в селе Саты."
 h1: Экспресс «Золотое кольцо» — круговой тур по национальным паркам Алматинской области
 text_locked: false
 photos:

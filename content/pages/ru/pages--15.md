@@ -2,8 +2,8 @@
 page: ru/pages/15.html
 url: /ru/pages/15.html
 section: Информационные страницы
-title: Контакты | Kazakhstan Travel
-description: Контакты Kazakhstan Travel. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Контакты Kazakhstan Travel: WhatsApp, телефон, почта"
+description: "Напишите в WhatsApp +7 777 525 98 85: укажите даты, число гостей и маршрут, и мы рассчитаем тур. Почта kztravel@mail.ru, Instagram @kazakhstan_travel."
 h1: Контакты Kazakhstan Travel
 text_locked: false
 photos: []

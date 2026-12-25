@@ -2,8 +2,8 @@
 page: en/private-tours/4-day-kegen-golden-ring/index.html
 url: /en/private-tours/4-day-kegen-golden-ring/
 section: Частные туры
-title: Golden Ring from the Kegen border — 4-day tour | Kazakhstan Travel
-description: Kegen border Golden Ring, circular tour around Almaty region national parks. Contact Kazakhstan Travel on WhatsApp to discuss your dates and tour.
+title: "4-Day Private Tour from the Kegen Border"
+description: "Meet us at the Kegen border for a private 4-day jeep tour: Kolsai and Kaindy lakes, Charyn Canyon and the Chundzha hot springs. Only your group."
 h1: 'Golden Ring from the Kegen border: a circular tour of Almaty region national parks'
 text_locked: false
 photos:

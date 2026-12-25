@@ -1,5 +1,6 @@
 ---
 title: "Tamgaly-Tas petroglyphs: an easy day trip from Almaty to the Ili River"
+seo_title: "Tamgaly-Tas Petroglyphs: Day Trip from Almaty"
 description: "Rock carvings from the Bronze Age to the Turkic period on the Ili River: how a private day trip to Tamgaly-Tas from Almaty works."
 status: published
 date: 2026-12-15

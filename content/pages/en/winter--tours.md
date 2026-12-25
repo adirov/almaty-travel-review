@@ -2,8 +2,8 @@
 page: en/winter/tours/index.html
 url: /en/winter/tours/
 section: Зима
-title: Winter tours | Kazakhstan Travel
-description: Winter tours. Contact Kazakhstan Travel on WhatsApp to discuss your dates and tour.
+title: "Winter Tours from Almaty: Charyn, Kolsai and Skiing"
+description: "Private winter trips from Almaty: Charyn Canyon and Kolsai Lake in one day by 4x4, plus skiing, snowboarding, lessons, freeride and heli-skiing."
 h1: Winter tours
 text_locked: false
 photos: []

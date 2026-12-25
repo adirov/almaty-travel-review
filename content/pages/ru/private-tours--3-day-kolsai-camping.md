@@ -2,8 +2,8 @@
 page: ru/private-tours/3-day-kolsai-camping/index.html
 url: /ru/private-tours/3-day-kolsai-camping/
 section: Частные туры
-title: Чарынский каньон, озеро Каинды, Кольсай-3 | Kazakhstan Travel
-description: Чарынский каньон, озеро Каинды, Кольсай-3. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Поход на Кольсай-3 с ночёвкой в горах, 3 дня"
+description: "Хайкинг-тур на 3 дня из Алматы: Чарынский каньон, озеро Каинды и поход к Кольсай-3 с ночёвкой в горах. Только ваша группа и личный гид-водитель."
 h1: Чарынский каньон, озеро Каинды, Кольсай-3
 text_locked: false
 photos:

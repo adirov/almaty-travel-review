@@ -2,8 +2,8 @@
 page: ru/winter/tours/index.html
 url: /ru/winter/tours/
 section: Зима
-title: Зимние туры | Kazakhstan Travel
-description: Зимние туры. Обсудите даты и программу с менеджером Kazakhstan Travel в WhatsApp.
+title: "Зимние туры из Алматы: Чарын, Кольсай, горные курорты"
+description: "Зимние поездки из Алматы: Чарын и Кольсай за один день на внедорожнике, катание на лыжах и сноуборде, уроки с инструктором, фрирайд и хели-ски."
 h1: Зимние туры
 text_locked: false
 photos: []
