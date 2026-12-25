@@ -331,6 +331,12 @@ collections:
     label: Заголовок
     widget: string
     i18n: true
+  - name: seo_title
+    label: 'SEO: заголовок для Google'
+    widget: string
+    required: false
+    i18n: true
+    hint: До ~60 символов. Пусто — берётся обычный заголовок.
   - name: description
     label: 'SEO: описание для Google'
     widget: text
